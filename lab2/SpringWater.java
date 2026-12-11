@@ -1,5 +1,3 @@
-package product;
-
 public class SpringWater extends Water {
     private double phLevel;
     private String region;
