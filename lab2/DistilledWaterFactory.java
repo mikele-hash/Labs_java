@@ -1,5 +1,3 @@
-package factory;
-
 import product.DistilledWater;
 import product.Water;
 
