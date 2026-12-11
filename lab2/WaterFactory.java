@@ -1,5 +1,3 @@
-package factory;
-
 import product.Water;
 
 public abstract class WaterFactory {
