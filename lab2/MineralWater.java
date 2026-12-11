@@ -1,5 +1,3 @@
-package product;
-
 public class MineralWater extends Water {
     private double mineralization;   // г/л
     private double sourceDepth;      // метров
