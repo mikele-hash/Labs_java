@@ -1,5 +1,3 @@
-package product;
-
 public abstract class Water {
     private String name;
     private double volumeMl;
