@@ -1,5 +1,3 @@
-package product;
-
 public class DistilledWater extends Water {
     private String distillationMethod;
     private double purityPercent;
