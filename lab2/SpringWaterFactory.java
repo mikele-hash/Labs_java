@@ -1,5 +1,3 @@
-package factory;
-
 import product.SpringWater;
 import product.Water;
 
